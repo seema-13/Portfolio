@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 36px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(6px);
+            padding: 12px;
+            border-radius: 10px;
+            width: 80%;
+            margin: auto;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #000;
+            background: #fff;
+            padding: 8px 15px;
+            border-radius: 6px;
+        }
+
+        section {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(8px);
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            animation: fadeIn 0.8s ease;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+            font-size: 28px;
+            border-left: 5px solid #fff;
+            padding-left: 10px;
+        }
+
+        p, li {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        /* Project Cards */
+        .project-card {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 12px 0;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.03);
+            background: rgba(255,255,255,0.35);
+        }
+
+        /* Contact form */
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        button {
+            margin-top: 12px;
+            padding: 12px 20px;
+            background: #fff;
+            color: #2575fc;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+            width: 160px;
+        }
+
+        button:hover {
+            background: #000;
+            color: #fff;
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        /* Responsive */
+        @media(max-width: 600px) {
+            header { font-size: 28px; }
+            nav { width: 95%; }
+            nav a { margin: 10px; }
+            section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>✨ My Portfolio ✨</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hi, I am Seema Banu, a creative and passionate web developer who loves designing modern and beautiful websites.
+        I enjoy building projects that are simple, interactive, and user-friendly.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li><b>Bachelor of Computer Science Engineering</b> – Malla Reddy College Of Engineering For Womens (2023–2027)</li>
+        <li><b>Intermediate</b> - MAM Junior College (2021-2023)</li>
+        <li><b>High School</b> – Udbhav RBL School (2021)</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>💻 Portfolio Website</h3>
+        <p>A modern and responsive website built using HTML and CSS.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>📱 Calculator App</h3>
+        <p>A clean and functional calculator using JavaScript.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>📝 Todo List App</h3>
+        <p>A simple task management tool with add/remove features.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="5" placeholder="Your Message"></textarea>
+
+    <button>Send Message</button>
+</section>
+
+</body>
+</html>
